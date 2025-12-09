@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pseudo-elements</title>
+<style>
+.star::before {
+  content: "$";
+}
+
+.offer::after {
+  content: " (Hello!)";
+  color: red;
+  font-weight: bold;
+}
+
+/* Box with a decorative blue strip using ::before */
+.box {
+  position: relative;
+  padding: 20px;
+  background: lightblue;
+  width: 200px;
+  margin-bottom: 20px;
+}
+.box::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 5px;
+  height: 100%;
+  background: blue;
+}
+
+/* Link with animated underline using ::after */
+.link {
+  position: relative;
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+.link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -3px;
+  width: 0%;
+  height: 2px;
+  background: blue;
+  transition: width 0.3s;
+}
+.link:hover::after {
+  width: 100%;
+}
+</style>
+</head>
+<body>
+  <h1>Pseudo-elements Demo</h1>
+
+  <p class="star">Price: 100</p>
+  <p class="offer">Limited Offer!</p>
+
+  <div class="box">Decorative Box</div>
+
+  <p><a href="#" class="link">Hover over this link</a></p>
+</body>
+</html>

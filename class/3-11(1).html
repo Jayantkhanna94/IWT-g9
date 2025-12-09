@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sliding Box</title>
+  <style>
+    .container {
+      position: relative;
+      width: 400px;
+      height: 100px;
+    }
+
+    .box {
+      width: 100px;
+      height: 100px;
+      background-color: #3498db;
+      position: absolute;
+      left: 0;
+      animation: slideRight 4s forwards;
+    }
+
+    @keyframes slideRight {
+      to {
+        left: 400px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="box"></div>
+  </div>
+</body>
+</html>

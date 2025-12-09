@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Units</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      color: grey;
+    }
+
+    .info {
+      max-width: 700px;
+      margin: 20px auto;
+      border-radius: 8px;
+      padding: 15px;
+    }
+
+    .container {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      margin-top: 20px;
+    }
+
+    .box {
+      border: 2px solid burlywood;
+      background-color: skyblue;
+      border-radius: 6px;
+      align-items: center;
+      color: darkmagenta;
+      font-weight: bold;
+    }
+
+    /* Using px */
+    .box-px {
+      width: 200px;
+      height: 100px;
+      font-size: 16px;
+    }
+
+    /* Using % */
+    .box-percent {
+      width: 50%;
+      height: 100px;
+      font-size: 100%;
+      
+    }
+
+    /* Using em */
+    .box-em {
+      width: 20em;
+      height: 10em;
+      font-size: 1.2em;
+     
+    }
+
+    /* Using rem */
+    .box-rem {
+      width: 15rem;
+      height: 8rem;
+      font-size: 1.5rem;
+      
+    }
+
+    
+  </style>
+</head>
+<body>
+  <h1>CSS Units</h1>
+
+  <div class="info">
+    <p>CSS supports multiple measurement units for styling elements. Commonly used units include:</p>
+    <ul>
+        <li><strong>rem</strong>: Relative to the root (html) element’s font size.</li>
+        <li><strong>%</strong> (percentage): Relative to the parent element’s size.</li>
+        <li><strong>px</strong> (pixels): Fixed unit, not responsive to screen size.</li>
+      <li><strong>em</strong>: Relative to the font size of the element’s parent.</li>
+    </ul>
+    <p>this is how different CSS units affect the size and scale of boxes.</p>
+  </div>
+
+  <div class="container">
+    <div>
+      <div class="box box-px">200px × 100px</div>
+      <div class="label">Using px (absolute)</div>
+    </div>
+
+    <div>
+      <div class="box box-percent">50% width</div>
+      <div class="label">Using % (relative)</div>
+    </div>
+
+    <div>
+      <div class="box box-em">20em × 10em</div>
+      <div class="label">Using em (relative to parent)</div>
+    </div>
+
+    <div>
+      <div class="box box-rem">15rem × 8rem</div>
+      <div class="label">Using rem (relative to root)</div>
+    </div>
+  </div>
+</body>
+</html>

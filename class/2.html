@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Moving Gradient Box</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<style>
+    body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #111;
+  margin: 0;
+}
+
+.gradient-box {
+  width: 200px;
+  height: 200px;
+  border-radius: 12px;
+  background: linear-gradient(270deg, #ff0055, #00ccff);
+  background-size: 400% 400%;
+  animation: moveGradient 5s ease-in-out infinite;
+}
+
+/* Animate the gradient shifting horizontally */
+@keyframes moveGradient {
+  0% {
+    background-position: 0% 50%;
+    transform: translateX(0);
+  }
+  50% {
+    background-position: 100% 50%;
+    transform: translateX(200px);
+  }
+  100% {
+    background-position: 0% 50%;
+    transform: translateX(0);
+  }
+}
+
+</style>
+<body>
+  <div class="gradient-box"></div>
+</body>
+</html>

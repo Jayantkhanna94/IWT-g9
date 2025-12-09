@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Form</title>
+</head>
+<body>
+  <h1>Contact Us</h1>
+
+  <form method="post">
+    <label>Full Name:</label><br>
+    <input type="text" required><br><br>
+
+    <label for="email">Email Address:</label><br>
+    <input type="email" required><br><br>
+
+     Contact Method:
+    <input type="radio" id="contact-email"checked>
+    <label for="contact-email">Email</label>
+    <input type="radio" id="contact-phone">
+    <label for="contact-phone">Phone</label><br><br>
+
+    Services Interested In:
+    <input type="checkbox" id="web-design">
+    <label for="web-design">Web Design</label><br>
+    <input type="checkbox" id="seo">
+    <label for="seo">SEO</label><br>
+    <input type="checkbox" id="marketing">
+    <label for="marketing">Digital Marketing</label><br><br>
+
+    <label for="inquiry">Reason for Inquiry:</label><br>
+    <select id="inquiry">
+      <option>General Question</option>
+      <option>Technical Support</option>
+      <option>Feedback</option>
+      <option>Business Proposal</option>
+    </select><br><br>
+
+    <label for="message">Your Message:</label><br>
+    <textarea id="message"  rows="5" cols="40" placeholder="Type message here..."></textarea><br><br>
+
+    <input type="submit">
+    <input type="reset">
+  </form>
+</body>
+</html>

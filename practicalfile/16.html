@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hover and Active Effects</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: wheat;
+      text-align: center;
+      padding: 40px;
+    }
+
+    h1 {
+      color: grey;
+    }
+
+    button {
+      background-color: greenyellow;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      font-size: 16px;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background-color 0.3s, transform 0.2s;
+    }
+
+    button:hover {
+      background-color: greenyellow; 
+    }
+
+    button:active {
+      transform: scale(0.95);
+    }
+
+    a {
+      color: lightcoral;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+      color: lightcoral;
+    }
+
+    .box {
+      width: 200px;
+      height: 100px;
+      background-color: beige;
+      border: 2px solid beige;
+      margin: 20px auto;
+      transition: background-color 0.3s, transform 0.3s;
+    }
+
+    .box:hover {
+      background-color: beige;
+      transform: scale(1.50);
+    }
+
+    .box:active {
+      background-color: lightblue;
+      transform: scale(0.98);
+    }
+  </style>
+</head>
+<body>
+  <h1>Hover and Active Effects</h1>
+
+  <button>Click Me</button>
+
+  <p><a href="click">Hover over this link</a></p>
+
+  <div class="box"></div>
+
+  <p>Hover over the box to see it grow and change color!</p>
+</body>
+</html>

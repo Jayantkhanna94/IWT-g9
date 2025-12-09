@@ -1,0 +1,12 @@
+p {
+    color: blue; /* element selector */
+  }
+  
+  .highlight {
+    color: green; /* class selector */
+  }
+  
+  #special {
+    color: purple; /* ID selector */
+  }
+  

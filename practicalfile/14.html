@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Navbar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #222;
+  color: white;
+  padding: 0.8rem 1.5rem;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.navl {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.navl a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.navl a:hover {
+  color: lightskyblue;
+}
+
+.mi {
+  display: none;
+  font-size: 1.8rem;
+}
+
+#mt {
+  display: none;
+}
+
+
+@media (max-width: 768px) {
+  .navl {
+    position: absolute;
+    top: 60px;
+    right: 0;
+    background-color: gray;
+    flex-direction: column;
+    width: 100%;
+    text-align: center;
+    display: none;
+  }
+
+  .navl a {
+    padding: 1rem 0;
+    border-top: 1px solid #333;
+  }
+
+  .mi {
+    display: block;
+  }
+
+  #mt:checked + .mi + .navl {
+    display: flex;
+  }
+}
+
+@media (min-width: 800px) {
+  .navl {
+    display: flex;
+    background: none;
+  }
+}
+
+</style>
+<body>
+  <header class="navbar">
+    <div class="logo">Logo</div>
+
+    <input type="checkbox" id="mt">
+    <label for="mt" class="mi">&#9776;</label>
+
+    <nav class="navl">
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Services</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+</body>
+</html>

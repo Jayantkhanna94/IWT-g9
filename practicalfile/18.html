@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Animation</title>
+  <style>
+    /* Fade In/Out Animation for Image */
+    .fade-image {
+      width: 300px;
+      opacity: 0;
+      animation: fadeInOut 4s infinite;
+    }
+
+    @keyframes fadeInOut {
+      0% { opacity: 0; }
+      50% { opacity: 1; }
+      100% { opacity: 0; }
+    }
+
+    /* Button Hover Transform */
+    .transform-button {
+      padding: 10px 20px;
+      background-color: #3498db;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      transition: transform 0.3s ease, background-color 0.3s ease;
+    }
+
+    .transform-button:hover {
+      transform: scale(1.1);
+      background-color: #2980b9;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>CSS Animation </h2>
+
+  <img src="1.png" alt="Placeholder" class="fade-image">
+
+  <br><br>
+
+  <button class="transform-button">Hover Me!</button>
+
+</body>
+</html>

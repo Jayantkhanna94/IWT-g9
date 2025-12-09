@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Client–Server Architecture & HTTP Observation</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f3f7fa;
+      color: #333;
+      line-height: 1.6;
+      padding: 20px;
+    }
+    h1, h2 {
+      color: #004a99;
+    }
+    
+    .box {
+      background: #d6ebff;
+      padding: 10px;
+      border-left: 4px solid #004a99;
+      margin-bottom: 15px;
+      border-radius: 6px;
+    }
+    pre {
+      background: #fff;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      padding: 10px;
+      overflow-x: auto;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Experiment: Client–Server Architecture and Observation of HTTP Requests & Responses</h1>
+
+  <h2>1. Objective</h2>
+  <div class="box">
+    To study the working of Client–Server Architecture and to observe HTTP requests and responses using browser Developer Tools.
+  </div>
+
+  <h2>2. Theory</h2>
+  <div class="box">
+    In Client–Server Architecture, the <b>client</b> (browser or application) sends a request to the <b>server</b>. 
+    The server processes this request and sends back a <b>response</b> (like HTML, CSS, or JSON data). 
+    This communication happens over the <b>HTTP/HTTPS</b> protocol.
+  </div>
+
+ 
+
+  <h2>3. Procedure</h2>
+  <div class="box">
+    <ol>
+      <li>Open any website (for example, <a href="https://www.google.com" target="_blank">https://www.google.com</a>).</li>
+      <li>Press <b>F12</b> or <b>Ctrl + Shift + I</b> to open Developer Tools.</li>
+      <li>Go to the <b>Network</b> tab.</li>
+      <li>Reload the page (<b>F5</b>).</li>
+      <li>Observe the list of HTTP requests sent by the browser to the server.</li>
+      <li>Click on any request to view its <b>Request Headers</b> and <b>Response Headers</b>.</li>
+    </ol>
+  </div>
+
+  <h2>4. Sample HTTP Request and Response</h2>
+  <pre>
+  GET /index.html HTTP/1.1
+  Host: www.example.com
+  User-Agent: Chrome/142.0
+  Accept: text/html
+  </pre>
+
+  <pre>
+  HTTP/1.1 200 OK
+  Content-Type: text/html
+  Content-Length: 1530
+  &lt;!DOCTYPE html&gt;
+  &lt;html&gt;
+     &lt;head&gt;&lt;title&gt;Example&lt;/title&gt;&lt;/head&gt;
+     &lt;body&gt;Hello World!&lt;/body&gt;
+  &lt;/html&gt;
+  </pre>
+
+  <h2>5. Observation</h2>
+  <div class="box">
+    The browser sends multiple HTTP requests for HTML, CSS, JS, and images.  
+    Each request receives a response with a status code such as <b>200 OK</b> (success) or <b>404 Not Found</b> (error).
+  </div>
+
+  <h2>6. Result</h2>
+  <div class="box">
+    Successfully observed the Client–Server communication and analyzed HTTP requests and responses using the Network tab in Developer Tools.
+  </div>
+
+</body>
+</html>

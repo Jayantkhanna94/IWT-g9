@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Navbar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;  
+  align-items: center;           
+  background-color: grey;
+  padding: 10px 20px;
+  color: white;
+}
+
+.logo {
+  font-size: 1.5em;
+  font-weight: bold;
+}
+
+.navl {
+  display: flex;
+  list-style: none;
+}
+
+.navl li {
+  margin-left: 20px;
+}
+
+.navl a {
+  text-decoration: none;
+  color: white;
+  font-size: 1em;
+}
+
+.navl a:hover {
+  color: orange;
+}
+
+#mt{
+  display: none;
+}
+
+.mi {
+  display: none;
+  font-size: 1.8em;
+}
+
+
+
+</style>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">LOGO</div>
+
+    <input type="checkbox" id="mt">
+    <label for="menu-toggle" class="mi"></label>
+
+    <ul class="navl">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Services</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+
+</body>
+</html>

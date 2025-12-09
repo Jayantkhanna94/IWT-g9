@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clean Flex Layout</title>
+    <style>
+        .boxes {
+            display: flex;
+            justify-content: space-around;
+            padding: 20px;
+            margin: 20px;
+        }
+
+        .box {
+            background-color: red;
+            color: white;
+            padding: 20px;
+            width: 200px;
+        }
+
+        .inner-box {
+            margin-top: 10px;
+            padding: 10px;
+            color: white;
+        }
+
+        .inner1 {
+            background-color: greenyellow;
+        }
+
+        .inner2 {
+            background-color: violet;
+        }
+
+        .box2 {
+            background-color: greenyellow;
+            color: white;
+        }
+
+        .box3 {
+            background-color: violet;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="boxes">
+        <div class="box">
+            1
+            <div class="inner-box inner1">1a</div>
+            <div class="inner-box inner2">1b</div>
+        </div>
+
+        <div class="box box2">2</div>
+        <div class="box box3">3</div>
+    </div>
+</body>
+
+</html>
